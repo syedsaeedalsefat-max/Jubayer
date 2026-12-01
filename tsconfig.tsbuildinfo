@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/analytical.ts","./src/main.tsx","./src/components/bracketscene.tsx","./src/components/controlspanel.tsx","./src/components/hero.tsx","./src/components/reportingpanel.tsx","./src/components/telemetrypanel.tsx","./src/components/verificationpanel.tsx","./src/hooks/usespeech.ts"],"version":"5.9.3"}
